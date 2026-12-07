@@ -4,8 +4,6 @@ Standalone MATLAB code for fractional spatiotemporal kernel reconstruction.
 The spatial intensity kernel and fractional derivative kernel share one
 bandwidth, `cfg.sigma`, with default value **1**.
 
-中文快速开始：下载后，在 MATLAB 中打开 `demo.m`，点击“运行”即可。
-空间强度特征核和分数阶导数特征核使用同一个 `cfg.sigma`，默认值为 1。
 
 ## Run the demo
 
